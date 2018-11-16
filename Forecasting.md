@@ -5,6 +5,7 @@ At a point of interest, take a radius (say 200 miles), and gather all
   * [NOAA NCEI](https://www.ncdc.noaa.gov/data-access/land-based-station-data/land-based-datasets)
 * air quality data, 
   * [EPA AQS](https://aqs.epa.gov/aqsweb/documents/ramltohtml.html)
+  * [EPA Airnow](https://airnow.zendesk.com/hc/en-us)
 * forecasted weather data, 
   * [NAM CONUS](http://www.nco.ncep.noaa.gov/pmb/products/nam/) 
   * [DarkSky](https://darksky.net/dev)
